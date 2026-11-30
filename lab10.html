@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<head>
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lab 10</title>
+    <link rel="stylesheet" href="lab10.css">
+    <script src="lab10.js" defer></script>
+</head>
+<body>
+    <header class="header">
+        <div class="brand">
+            <div>
+                <h1>Колекція годинників та аксесуарів</h1>
+            </div>
+        </div>
+    </header>
+
+    <div class="container">
+        <aside class="sidebar">
+            <h2>Категорії</h2>
+            <ul id="categories-list" class="categories-list"></ul>
+            <button id="see-all-btn" class="see-all-btn active">See all products</button>
+        </aside>
+
+        <main class="content">
+            <div class="content-header">
+                <h2 id="current-category-title">Усі товари</h2>
+                <span id="products-count" class="badge">0</span>
+            </div>
+            <div id="products-grid" class="products-grid"></div>
+        </main>
+    </div>
+
+    <div id="product-modal" class="modal hidden">
+        <div class="modal-content">
+            <span id="close-modal" class="close-btn">&times;</span>
+            <div id="modal-body"></div>
+        </div>
+    </div>
+</body>
+</html>
